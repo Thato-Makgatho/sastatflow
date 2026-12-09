@@ -1,5 +1,10 @@
 # SAStatFlow
 
+## Live Application
+
+Try SAStatFlow: [Open the live application](https://thatomakgatho-sastatflow.streamlit.app/)
+
+
 **An independent statistical data processing and analysis platform prototype.**
 
 SAStatFlow is an actively developed Python and Streamlit application for importing, validating, processing, organising and analysing statistical datasets.
