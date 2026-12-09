@@ -1,0 +1,8 @@
+industry_category,constant_price_yoy_pct,current_price_yoy_pct,yoy_growth_difference_pp,constant_price_mom_pct,current_price_mom_pct,mom_growth_difference_pp,constant_price_series,current_price_series,reference_period,constant_price_yoy_rank
+All other retailers,7.310103,7.490075,0.179972,-1.330734,-1.216150,0.114584,con_S6239_D11,sales6239_D11,2026-09,1
+"Retailers in household furniture,appliances and equipment",5.382562,3.330228,-2.052334,2.288428,1.976557,-0.311871,con_S6233_D11,sales6233_D11,2026-09,2
+"Retailers of food, beverages and tobacco in specialised stores",3.612032,4.801823,1.189791,-1.297383,-0.509928,0.787455,con_S6220_D11,sales6220_D11,2026-09,3
+"Retailers in textiles,clothing,footwear and leather goods",2.668751,3.423789,0.755038,-1.542004,-1.715993,-0.173989,con_S6232_D11,sales6232_D11,2026-09,4
+General dealers,2.255270,4.081466,1.826196,0.518021,0.605249,0.087228,con_S621C_D11,sales621C_D11,2026-09,5
+"Retailers in pharmaceutical and medical goods,cosmetics and toiletries",1.398601,3.641401,2.242800,-0.632578,0.172150,0.804728,con_S6231_D11,sales6231_D11,2026-09,6
+"Retailers in hardware,paint and glass",-0.971261,3.086086,4.057347,-0.348106,-0.303697,0.044409,con_S6234_D11,sales6234_D11,2026-09,7

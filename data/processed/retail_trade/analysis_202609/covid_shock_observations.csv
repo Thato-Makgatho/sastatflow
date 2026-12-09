@@ -1,0 +1,15 @@
+industry_category,reference_period,previous_year_period,previous_year_constant_price_sales_r_million,current_constant_price_sales_r_million,reported_yoy_growth_pct,recalculated_yoy_from_displayed_sales_pct
+All other retailers,2020-04,2019-04,13673.000000,1572.000000,-88.502889,-88.502889
+All other retailers,2021-04,2020-04,1572.000000,11022.000000,601.145038,601.145038
+General dealers,2020-04,2019-04,41393.000000,35812.000000,-13.482956,-13.482956
+General dealers,2021-04,2020-04,35812.000000,41480.000000,15.827097,15.827097
+"Retailers in hardware,paint and glass",2020-04,2019-04,8055.000000,951.000000,-88.193669,-88.193669
+"Retailers in hardware,paint and glass",2021-04,2020-04,951.000000,8532.000000,797.160883,797.160883
+"Retailers in household furniture,appliances and equipment",2020-04,2019-04,3234.000000,428.000000,-86.765615,-86.765615
+"Retailers in household furniture,appliances and equipment",2021-04,2020-04,428.000000,3587.000000,738.084112,738.084112
+"Retailers in pharmaceutical and medical goods,cosmetics and toiletries",2020-04,2019-04,6974.000000,5959.000000,-14.554058,-14.554058
+"Retailers in pharmaceutical and medical goods,cosmetics and toiletries",2021-04,2020-04,5959.000000,7065.000000,18.560161,18.560161
+"Retailers in textiles,clothing,footwear and leather goods",2020-04,2019-04,14046.000000,781.000000,-94.439698,-94.439698
+"Retailers in textiles,clothing,footwear and leather goods",2021-04,2020-04,781.000000,14441.000000,1749.039693,1749.039693
+"Retailers of food, beverages and tobacco in specialised stores",2020-04,2019-04,8409.000000,5365.000000,-36.199310,-36.199310
+"Retailers of food, beverages and tobacco in specialised stores",2021-04,2020-04,5365.000000,8773.000000,63.522833,63.522833

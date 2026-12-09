@@ -1,0 +1,27 @@
+SASTATFLOW - SECTOR ROBUSTNESS ANALYSIS
+======================================================================
+Industries analysed: 7
+Monthly observations: 1575
+COVID comparison observations: 14
+
+METHODOLOGY
+Mean and median use all available monthly constant-price YoY rates.
+Sensitivity excludes April 2020 and April 2021 only.
+Original observations remain in the main analytical dataset.
+CAGR uses annual average constant-price sales for 2008 and 2025.
+CAGR formula: ((2025 average / 2008 average)^(1/17) - 1) * 100.
+The April sensitivity is not a full adjustment for COVID-19 effects.
+
+SECTOR PERFORMANCE RANKED BY REAL-SALES CAGR
+1. Retailers in textiles,clothing,footwear and leather goods | CAGR: 4.179649% | Mean YoY: 12.013515% | Median YoY: 4.412149%
+2. Retailers in household furniture,appliances and equipment | CAGR: 3.828475% | Mean YoY: 7.314546% | Median YoY: 3.789474%
+3. Retailers in pharmaceutical and medical goods,cosmetics and toiletries | CAGR: 2.837754% | Mean YoY: 2.946761% | Median YoY: 2.756746%
+4. General dealers | CAGR: 1.965996% | Mean YoY: 2.017568% | Median YoY: 1.816892%
+5. All other retailers | CAGR: 1.292610% | Mean YoY: 4.726502% | Median YoY: 2.400794%
+6. Retailers of food, beverages and tobacco in specialised stores | CAGR: 0.436859% | Mean YoY: 0.795835% | Median YoY: 0.123778%
+7. Retailers in hardware,paint and glass | CAGR: -0.032295% | Mean YoY: 3.532650% | Median YoY: 0.000000%
+
+OUTPUT FILES
+C:\Users\27662\Documents\SASTATFLOW\data\processed\retail_trade\analysis_202609\sector_robustness_metrics.csv
+C:\Users\27662\Documents\SASTATFLOW\data\processed\retail_trade\analysis_202609\covid_shock_observations.csv
+C:\Users\27662\Documents\SASTATFLOW\data\processed\retail_trade\analysis_202609\sector_robustness_report.txt

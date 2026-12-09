@@ -1,0 +1,17 @@
+SASTATFLOW INDEPENDENT TRANSFORMATION VALIDATION
+============================================================
+original_observations: 6417
+derived_observations: 6417
+series_validated: 25
+yoy_values_validated: 6117
+mom_values_validated: 3980
+original_values_preserved: PASSED
+metadata_preserved: PASSED
+yoy_recalculation: PASSED
+mom_recalculation: PASSED
+duplicate_observations: 0
+missing_observations: 0
+unexpected_period_gaps: 0
+input_sha256: bd2bf2d2d3677671397932f1efa2fa5a09d74e1db50b9042e1359d7cf27f62ea
+derived_sha256: c5fa8aea393f65e732560269ddeaef4fd4a6f284751c58f1cf4bd0c387324797
+validation_status: PASSED

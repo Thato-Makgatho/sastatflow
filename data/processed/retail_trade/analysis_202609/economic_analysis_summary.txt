@@ -1,0 +1,22 @@
+SASTATFLOW ECONOMIC ANALYSIS SUMMARY
+============================================================
+reference_period: 2026-09
+industry_categories_compared: 7
+aggregate_indicators: 4
+industry_comparison: seasonally adjusted current and constant prices
+ranking_basis: year-on-year constant-price growth
+growth_difference: current-price growth minus constant-price growth
+growth_difference_is_not_a_direct_inflation_measure: TRUE
+
+INDUSTRY PERFORMANCE RANKING
+1. All other retailers: 7.310103% constant-price YoY
+2. Retailers in household furniture,appliances and equipment: 5.382562% constant-price YoY
+3. Retailers of food, beverages and tobacco in specialised stores: 3.612032% constant-price YoY
+4. Retailers in textiles,clothing,footwear and leather goods: 2.668751% constant-price YoY
+5. General dealers: 2.255270% constant-price YoY
+6. Retailers in pharmaceutical and medical goods,cosmetics and toiletries: 1.398601% constant-price YoY
+7. Retailers in hardware,paint and glass: -0.971261% constant-price YoY
+
+OUTPUTS
+C:\Users\27662\Documents\SASTATFLOW\data\processed\retail_trade\analysis_202609\latest_sector_performance_202609.csv
+C:\Users\27662\Documents\SASTATFLOW\data\processed\retail_trade\analysis_202609\latest_aggregate_indicators_202609.csv

@@ -1,0 +1,5 @@
+series_code,price_basis,adjustment_status,latest_yoy_growth_pct,latest_mom_growth_pct,reference_period
+con_act,At constant prices,Actual values,2.429795,,2026-09
+con_seas,At constant prices,Seasonally adjusted values,2.816554,-0.280152,2026-09
+cur_act,At current prices,Actual values,3.903759,,2026-09
+cur_seas,At current prices,Seasonally adjusted values,4.219896,-0.085932,2026-09

@@ -1,0 +1,23 @@
+SASTATFLOW - VISUALISATION GENERATION REPORT
+=================================================================
+Monthly observations used: 1575
+Industries visualised: 7
+Charts generated: 5
+Chart resolution: 240 DPI
+Original analysis datasets modified: NO
+Visualisation method: Matplotlib
+
+OUTPUT DIRECTORY
+C:\Users\27662\Documents\SASTATFLOW\reports\retail_trade\202609\visualisations
+
+CHARTS
+01_long_run_constant_price_sales_index.png
+02_sector_real_sales_cagr_ranking.png
+03_latest_sector_growth_september_2026.png
+04_april_covid_shock_index.png
+05_growth_volatility_sensitivity.png
+
+MANIFEST
+C:\Users\27662\Documents\SASTATFLOW\reports\retail_trade\202609\visualisations\visualisation_manifest.csv
+
+VISUALISATION STATUS: COMPLETED

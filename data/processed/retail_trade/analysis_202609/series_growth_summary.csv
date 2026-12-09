@@ -1,0 +1,26 @@
+series_code,classification_type,industry_category,price_basis,adjustment_status,price_measure_interpretation,observations,first_period,last_period,yoy_growth_observations,latest_yoy_period,latest_yoy_growth_pct,mom_growth_observations,latest_mom_period,latest_mom_growth_pct
+con_act,Total,,At constant prices,Actual values,Constant-price measure,297,2002-01,2026-09,285,2026-09,2.429795,0,,
+con_seas,Total,,At constant prices,Seasonally adjusted values,Constant-price measure,297,2002-01,2026-09,285,2026-09,2.816554,296,2026-09,-0.280152
+cur_act,Total,,At current prices,Actual values,Current-price measure (nominal),297,2002-01,2026-09,285,2026-09,3.903759,0,,
+cur_seas,Total,,At current prices,Seasonally adjusted values,Current-price measure (nominal),297,2002-01,2026-09,285,2026-09,4.219896,296,2026-09,-0.085932
+sales621C,Type of dealer,General dealers,At current prices,Actual values,Current-price measure (nominal),261,2005-01,2026-09,249,2026-09,4.049824,0,,
+sales6220,Type of dealer,"Retailers of food, beverages and tobacco in specialised stores",At current prices,Actual values,Current-price measure (nominal),261,2005-01,2026-09,249,2026-09,4.890517,0,,
+sales6231,Type of dealer,"Retailers in pharmaceutical and medical goods,cosmetics and toiletries",At current prices,Actual values,Current-price measure (nominal),261,2005-01,2026-09,249,2026-09,3.438486,0,,
+sales6232,Type of dealer,"Retailers in textiles,clothing,footwear and leather goods",At current prices,Actual values,Current-price measure (nominal),261,2005-01,2026-09,249,2026-09,1.798064,0,,
+sales6233,Type of dealer,"Retailers in household furniture,appliances and equipment",At current prices,Actual values,Current-price measure (nominal),261,2005-01,2026-09,249,2026-09,3.720463,0,,
+sales6234,Type of dealer,"Retailers in hardware,paint and glass",At current prices,Actual values,Current-price measure (nominal),261,2005-01,2026-09,249,2026-09,2.531098,0,,
+sales6239,Type of dealer,All other retailers,At current prices,Actual values,Current-price measure (nominal),261,2005-01,2026-09,249,2026-09,6.974410,0,,
+sales621C_D11,Type of dealer,General dealers,At current prices,Seasonally adjusted values,Current-price measure (nominal),261,2005-01,2026-09,249,2026-09,4.081466,260,2026-09,0.605249
+sales6220_D11,Type of dealer,"Retailers of food, beverages and tobacco in specialised stores",At current prices,Seasonally adjusted values,Current-price measure (nominal),261,2005-01,2026-09,249,2026-09,4.801823,260,2026-09,-0.509928
+sales6231_D11,Type of dealer,"Retailers in pharmaceutical and medical goods,cosmetics and toiletries",At current prices,Seasonally adjusted values,Current-price measure (nominal),261,2005-01,2026-09,249,2026-09,3.641401,260,2026-09,0.172150
+sales6232_D11,Type of dealer,"Retailers in textiles,clothing,footwear and leather goods",At current prices,Seasonally adjusted values,Current-price measure (nominal),261,2005-01,2026-09,249,2026-09,3.423789,260,2026-09,-1.715993
+sales6233_D11,Type of dealer,"Retailers in household furniture,appliances and equipment",At current prices,Seasonally adjusted values,Current-price measure (nominal),261,2005-01,2026-09,249,2026-09,3.330228,260,2026-09,1.976557
+sales6234_D11,Type of dealer,"Retailers in hardware,paint and glass",At current prices,Seasonally adjusted values,Current-price measure (nominal),261,2005-01,2026-09,249,2026-09,3.086086,260,2026-09,-0.303697
+sales6239_D11,Type of dealer,All other retailers,At current prices,Seasonally adjusted values,Current-price measure (nominal),261,2005-01,2026-09,249,2026-09,7.490075,260,2026-09,-1.216150
+con_S621C_D11,Type of dealer,General dealers,At constant prices,Seasonally adjusted values,Constant-price measure,225,2008-01,2026-09,213,2026-09,2.255270,224,2026-09,0.518021
+con_S6220_D11,Type of dealer,"Retailers of food, beverages and tobacco in specialised stores",At constant prices,Seasonally adjusted values,Constant-price measure,225,2008-01,2026-09,213,2026-09,3.612032,224,2026-09,-1.297383
+con_S6231_D11,Type of dealer,"Retailers in pharmaceutical and medical goods,cosmetics and toiletries",At constant prices,Seasonally adjusted values,Constant-price measure,225,2008-01,2026-09,213,2026-09,1.398601,224,2026-09,-0.632578
+con_S6232_D11,Type of dealer,"Retailers in textiles,clothing,footwear and leather goods",At constant prices,Seasonally adjusted values,Constant-price measure,225,2008-01,2026-09,213,2026-09,2.668751,224,2026-09,-1.542004
+con_S6233_D11,Type of dealer,"Retailers in household furniture,appliances and equipment",At constant prices,Seasonally adjusted values,Constant-price measure,225,2008-01,2026-09,213,2026-09,5.382562,224,2026-09,2.288428
+con_S6234_D11,Type of dealer,"Retailers in hardware,paint and glass",At constant prices,Seasonally adjusted values,Constant-price measure,225,2008-01,2026-09,213,2026-09,-0.971261,224,2026-09,-0.348106
+con_S6239_D11,Type of dealer,All other retailers,At constant prices,Seasonally adjusted values,Constant-price measure,225,2008-01,2026-09,213,2026-09,7.310103,224,2026-09,-1.330734

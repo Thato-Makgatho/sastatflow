@@ -1,0 +1,134 @@
+year,industry_category,coverage_months,period_basis,comparison_basis,average_current_price_sales_r_million,average_constant_price_sales_r_million,current_price_annual_growth_pct,constant_price_annual_growth_pct,constant_price_series
+2008,General dealers,12,Full calendar year,Baseline - no prior-year coverage,18734.250000,32077.416667,,,con_S621C_D11
+2009,General dealers,12,Full calendar year,Calendar-year average vs prior year,20476.166667,31950.250000,9.298033,-0.396437,con_S621C_D11
+2010,General dealers,12,Full calendar year,Calendar-year average vs prior year,22010.250000,33822.750000,7.492044,5.860674,con_S621C_D11
+2011,General dealers,12,Full calendar year,Calendar-year average vs prior year,24196.250000,35858.666667,9.931736,6.019371,con_S621C_D11
+2012,General dealers,12,Full calendar year,Calendar-year average vs prior year,26497.666667,37276.416667,9.511460,3.953716,con_S621C_D11
+2013,General dealers,12,Full calendar year,Calendar-year average vs prior year,28263.583333,37970.333333,6.664423,1.861543,con_S621C_D11
+2014,General dealers,12,Full calendar year,Calendar-year average vs prior year,30550.416667,38571.333333,8.091095,1.582815,con_S621C_D11
+2015,General dealers,12,Full calendar year,Calendar-year average vs prior year,32933.916667,39630.583333,7.801858,2.746210,con_S621C_D11
+2016,General dealers,12,Full calendar year,Calendar-year average vs prior year,36041.666667,40137.500000,9.436321,1.279105,con_S621C_D11
+2017,General dealers,12,Full calendar year,Calendar-year average vs prior year,38255.416667,40693.583333,6.142197,1.385446,con_S621C_D11
+2018,General dealers,12,Full calendar year,Calendar-year average vs prior year,39586.666667,41016.583333,3.479899,0.793737,con_S621C_D11
+2019,General dealers,12,Full calendar year,Calendar-year average vs prior year,41522.000000,41558.000000,4.888851,1.319995,con_S621C_D11
+2020,General dealers,12,Full calendar year,Calendar-year average vs prior year,42775.166667,41463.083333,3.018079,-0.228396,con_S621C_D11
+2021,General dealers,12,Full calendar year,Calendar-year average vs prior year,45153.000000,41953.583333,5.558911,1.182980,con_S621C_D11
+2022,General dealers,12,Full calendar year,Calendar-year average vs prior year,49470.083333,42682.916667,9.561011,1.738429,con_S621C_D11
+2023,General dealers,12,Full calendar year,Calendar-year average vs prior year,52753.166667,41546.500000,6.636503,-2.662463,con_S621C_D11
+2024,General dealers,12,Full calendar year,Calendar-year average vs prior year,57607.416667,43431.666667,9.201817,4.537486,con_S621C_D11
+2025,General dealers,12,Full calendar year,Calendar-year average vs prior year,60855.833333,44662.250000,5.638886,2.833378,con_S621C_D11
+2026,General dealers,9,Partial year,January-September YTD vs prior year,62787.777778,45290.111111,3.721066,1.681085,con_S621C_D11
+2008,"Retailers of food, beverages and tobacco in specialised stores",12,Full calendar year,Baseline - no prior-year coverage,4050.250000,7944.500000,,,con_S6220_D11
+2009,"Retailers of food, beverages and tobacco in specialised stores",12,Full calendar year,Calendar-year average vs prior year,4378.833333,7900.666667,8.112668,-0.551744,con_S6220_D11
+2010,"Retailers of food, beverages and tobacco in specialised stores",12,Full calendar year,Calendar-year average vs prior year,4589.500000,8004.500000,4.811023,1.314235,con_S6220_D11
+2011,"Retailers of food, beverages and tobacco in specialised stores",12,Full calendar year,Calendar-year average vs prior year,4852.583333,7875.500000,5.732287,-1.611593,con_S6220_D11
+2012,"Retailers of food, beverages and tobacco in specialised stores",12,Full calendar year,Calendar-year average vs prior year,5365.250000,8133.416667,10.564819,3.274924,con_S6220_D11
+2013,"Retailers of food, beverages and tobacco in specialised stores",12,Full calendar year,Calendar-year average vs prior year,5657.500000,8133.916667,5.447090,0.006147,con_S6220_D11
+2014,"Retailers of food, beverages and tobacco in specialised stores",12,Full calendar year,Calendar-year average vs prior year,6054.833333,8141.583333,7.023126,0.094256,con_S6220_D11
+2015,"Retailers of food, beverages and tobacco in specialised stores",12,Full calendar year,Calendar-year average vs prior year,6517.416667,8223.166667,7.639902,1.002057,con_S6220_D11
+2016,"Retailers of food, beverages and tobacco in specialised stores",12,Full calendar year,Calendar-year average vs prior year,7187.750000,8449.666667,10.285261,2.754413,con_S6220_D11
+2017,"Retailers of food, beverages and tobacco in specialised stores",12,Full calendar year,Calendar-year average vs prior year,8045.166667,8815.833333,11.928860,4.333504,con_S6220_D11
+2018,"Retailers of food, beverages and tobacco in specialised stores",12,Full calendar year,Calendar-year average vs prior year,8337.833333,8619.166667,3.637795,-2.230835,con_S6220_D11
+2019,"Retailers of food, beverages and tobacco in specialised stores",12,Full calendar year,Calendar-year average vs prior year,8698.416667,8706.666667,4.324665,1.015179,con_S6220_D11
+2020,"Retailers of food, beverages and tobacco in specialised stores",12,Full calendar year,Calendar-year average vs prior year,8371.916667,8040.833333,-3.753557,-7.647397,con_S6220_D11
+2021,"Retailers of food, beverages and tobacco in specialised stores",12,Full calendar year,Calendar-year average vs prior year,9425.333333,8523.583333,12.582742,6.003731,con_S6220_D11
+2022,"Retailers of food, beverages and tobacco in specialised stores",12,Full calendar year,Calendar-year average vs prior year,10437.666667,8804.083333,10.740557,3.290869,con_S6220_D11
+2023,"Retailers of food, beverages and tobacco in specialised stores",12,Full calendar year,Calendar-year average vs prior year,10941.500000,8574.833333,4.827069,-2.603905,con_S6220_D11
+2024,"Retailers of food, beverages and tobacco in specialised stores",12,Full calendar year,Calendar-year average vs prior year,11387.916667,8674.500000,4.080032,1.162316,con_S6220_D11
+2025,"Retailers of food, beverages and tobacco in specialised stores",12,Full calendar year,Calendar-year average vs prior year,11984.500000,8555.583333,5.238740,-1.370876,con_S6220_D11
+2026,"Retailers of food, beverages and tobacco in specialised stores",9,Partial year,January-September YTD vs prior year,12442.444444,8562.888889,4.367358,-0.146413,con_S6220_D11
+2008,"Retailers in pharmaceutical and medical goods,cosmetics and toiletries",12,Full calendar year,Baseline - no prior-year coverage,2651.083333,4587.750000,,,con_S6231_D11
+2009,"Retailers in pharmaceutical and medical goods,cosmetics and toiletries",12,Full calendar year,Calendar-year average vs prior year,3032.750000,4657.416667,14.396630,1.518537,con_S6231_D11
+2010,"Retailers in pharmaceutical and medical goods,cosmetics and toiletries",12,Full calendar year,Calendar-year average vs prior year,3514.000000,5141.166667,15.868436,10.386659,con_S6231_D11
+2011,"Retailers in pharmaceutical and medical goods,cosmetics and toiletries",12,Full calendar year,Calendar-year average vs prior year,3827.916667,5417.000000,8.933314,5.365189,con_S6231_D11
+2012,"Retailers in pharmaceutical and medical goods,cosmetics and toiletries",12,Full calendar year,Calendar-year average vs prior year,4080.583333,5597.250000,6.600631,3.327488,con_S6231_D11
+2013,"Retailers in pharmaceutical and medical goods,cosmetics and toiletries",12,Full calendar year,Calendar-year average vs prior year,4244.166667,5630.500000,4.008822,0.594042,con_S6231_D11
+2014,"Retailers in pharmaceutical and medical goods,cosmetics and toiletries",12,Full calendar year,Calendar-year average vs prior year,4525.333333,5741.333333,6.624779,1.968446,con_S6231_D11
+2015,"Retailers in pharmaceutical and medical goods,cosmetics and toiletries",12,Full calendar year,Calendar-year average vs prior year,4949.166667,5958.583333,9.365793,3.783964,con_S6231_D11
+2016,"Retailers in pharmaceutical and medical goods,cosmetics and toiletries",12,Full calendar year,Calendar-year average vs prior year,5501.750000,6306.416667,11.165179,5.837517,con_S6231_D11
+2017,"Retailers in pharmaceutical and medical goods,cosmetics and toiletries",12,Full calendar year,Calendar-year average vs prior year,6043.000000,6535.250000,9.837779,3.628579,con_S6231_D11
+2018,"Retailers in pharmaceutical and medical goods,cosmetics and toiletries",12,Full calendar year,Calendar-year average vs prior year,6446.500000,6749.666667,6.677147,3.280925,con_S6231_D11
+2019,"Retailers in pharmaceutical and medical goods,cosmetics and toiletries",12,Full calendar year,Calendar-year average vs prior year,6874.666667,6879.083333,6.641847,1.917379,con_S6231_D11
+2020,"Retailers in pharmaceutical and medical goods,cosmetics and toiletries",12,Full calendar year,Calendar-year average vs prior year,7168.250000,6934.250000,4.270510,0.801948,con_S6231_D11
+2021,"Retailers in pharmaceutical and medical goods,cosmetics and toiletries",12,Full calendar year,Calendar-year average vs prior year,7921.083333,7342.750000,10.502331,5.891048,con_S6231_D11
+2022,"Retailers in pharmaceutical and medical goods,cosmetics and toiletries",12,Full calendar year,Calendar-year average vs prior year,8334.750000,7282.750000,5.222350,-0.817133,con_S6231_D11
+2023,"Retailers in pharmaceutical and medical goods,cosmetics and toiletries",12,Full calendar year,Calendar-year average vs prior year,8676.750000,7046.583333,4.103302,-3.242823,con_S6231_D11
+2024,"Retailers in pharmaceutical and medical goods,cosmetics and toiletries",12,Full calendar year,Calendar-year average vs prior year,9283.083333,7137.333333,6.988024,1.287858,con_S6231_D11
+2025,"Retailers in pharmaceutical and medical goods,cosmetics and toiletries",12,Full calendar year,Calendar-year average vs prior year,9930.916667,7382.333333,6.978644,3.432655,con_S6231_D11
+2026,"Retailers in pharmaceutical and medical goods,cosmetics and toiletries",9,Partial year,January-September YTD vs prior year,10365.888889,7539.555556,5.550590,2.844845,con_S6231_D11
+2008,"Retailers in textiles,clothing,footwear and leather goods",12,Full calendar year,Baseline - no prior-year coverage,6558.333333,8941.833333,,,con_S6232_D11
+2009,"Retailers in textiles,clothing,footwear and leather goods",12,Full calendar year,Calendar-year average vs prior year,6811.166667,8802.083333,3.855146,-1.562879,con_S6232_D11
+2010,"Retailers in textiles,clothing,footwear and leather goods",12,Full calendar year,Calendar-year average vs prior year,7415.083333,9490.750000,8.866567,7.823905,con_S6232_D11
+2011,"Retailers in textiles,clothing,footwear and leather goods",12,Full calendar year,Calendar-year average vs prior year,8024.083333,10067.333333,8.212989,6.075214,con_S6232_D11
+2012,"Retailers in textiles,clothing,footwear and leather goods",12,Full calendar year,Calendar-year average vs prior year,8844.666667,10784.583333,10.226506,7.124528,con_S6232_D11
+2013,"Retailers in textiles,clothing,footwear and leather goods",12,Full calendar year,Calendar-year average vs prior year,9803.583333,11595.916667,10.841750,7.523085,con_S6232_D11
+2014,"Retailers in textiles,clothing,footwear and leather goods",12,Full calendar year,Calendar-year average vs prior year,10655.666667,11990.583333,8.691550,3.403497,con_S6232_D11
+2015,"Retailers in textiles,clothing,footwear and leather goods",12,Full calendar year,Calendar-year average vs prior year,11607.666667,12549.166667,8.934213,4.658517,con_S6232_D11
+2016,"Retailers in textiles,clothing,footwear and leather goods",12,Full calendar year,Calendar-year average vs prior year,12512.583333,12909.083333,7.795853,2.868052,con_S6232_D11
+2017,"Retailers in textiles,clothing,footwear and leather goods",12,Full calendar year,Calendar-year average vs prior year,13177.250000,13325.083333,5.311986,3.222537,con_S6232_D11
+2018,"Retailers in textiles,clothing,footwear and leather goods",12,Full calendar year,Calendar-year average vs prior year,13703.583333,13839.166667,3.994258,3.858012,con_S6232_D11
+2019,"Retailers in textiles,clothing,footwear and leather goods",12,Full calendar year,Calendar-year average vs prior year,14167.750000,14174.750000,3.387192,2.424881,con_S6232_D11
+2020,"Retailers in textiles,clothing,footwear and leather goods",12,Full calendar year,Calendar-year average vs prior year,12516.333333,12505.416667,-11.656167,-11.776810,con_S6232_D11
+2021,"Retailers in textiles,clothing,footwear and leather goods",12,Full calendar year,Calendar-year average vs prior year,15075.583333,14939.333333,20.447282,19.462899,con_S6232_D11
+2022,"Retailers in textiles,clothing,footwear and leather goods",12,Full calendar year,Calendar-year average vs prior year,16458.416667,15894.250000,9.172669,6.391963,con_S6232_D11
+2023,"Retailers in textiles,clothing,footwear and leather goods",12,Full calendar year,Calendar-year average vs prior year,17996.750000,16723.500000,9.346788,5.217296,con_S6232_D11
+2024,"Retailers in textiles,clothing,footwear and leather goods",12,Full calendar year,Calendar-year average vs prior year,18429.833333,16838.083333,2.406453,0.685164,con_S6232_D11
+2025,"Retailers in textiles,clothing,footwear and leather goods",12,Full calendar year,Calendar-year average vs prior year,19788.416667,17936.416667,7.371653,6.522912,con_S6232_D11
+2026,"Retailers in textiles,clothing,footwear and leather goods",9,Partial year,January-September YTD vs prior year,20422.666667,18362.222222,3.594154,3.037634,con_S6232_D11
+2008,"Retailers in household furniture,appliances and equipment",12,Full calendar year,Baseline - no prior-year coverage,2565.750000,2311.333333,,,con_S6233_D11
+2009,"Retailers in household furniture,appliances and equipment",12,Full calendar year,Calendar-year average vs prior year,2481.333333,2163.500000,-3.290136,-6.396020,con_S6233_D11
+2010,"Retailers in household furniture,appliances and equipment",12,Full calendar year,Calendar-year average vs prior year,2727.750000,2481.083333,9.930817,14.679146,con_S6233_D11
+2011,"Retailers in household furniture,appliances and equipment",12,Full calendar year,Calendar-year average vs prior year,2876.750000,2731.833333,5.462377,10.106472,con_S6233_D11
+2012,"Retailers in household furniture,appliances and equipment",12,Full calendar year,Calendar-year average vs prior year,2965.833333,2872.833333,3.096666,5.161369,con_S6233_D11
+2013,"Retailers in household furniture,appliances and equipment",12,Full calendar year,Calendar-year average vs prior year,2844.166667,2746.833333,-4.102276,-4.385914,con_S6233_D11
+2014,"Retailers in household furniture,appliances and equipment",12,Full calendar year,Calendar-year average vs prior year,2920.666667,2793.083333,2.689716,1.683757,con_S6233_D11
+2015,"Retailers in household furniture,appliances and equipment",12,Full calendar year,Calendar-year average vs prior year,2919.500000,2808.416667,-0.039945,0.548975,con_S6233_D11
+2016,"Retailers in household furniture,appliances and equipment",12,Full calendar year,Calendar-year average vs prior year,2948.250000,2784.000000,0.984758,-0.869410,con_S6233_D11
+2017,"Retailers in household furniture,appliances and equipment",12,Full calendar year,Calendar-year average vs prior year,3003.583333,2881.333333,1.876820,3.496169,con_S6233_D11
+2018,"Retailers in household furniture,appliances and equipment",12,Full calendar year,Calendar-year average vs prior year,3214.083333,3178.416667,7.008296,10.310620,con_S6233_D11
+2019,"Retailers in household furniture,appliances and equipment",12,Full calendar year,Calendar-year average vs prior year,3264.000000,3262.416667,1.553061,2.642825,con_S6233_D11
+2020,"Retailers in household furniture,appliances and equipment",12,Full calendar year,Calendar-year average vs prior year,3133.333333,3175.916667,-4.003268,-2.651409,con_S6233_D11
+2021,"Retailers in household furniture,appliances and equipment",12,Full calendar year,Calendar-year average vs prior year,3582.333333,3626.916667,14.329787,14.200624,con_S6233_D11
+2022,"Retailers in household furniture,appliances and equipment",12,Full calendar year,Calendar-year average vs prior year,3712.833333,3686.833333,3.642877,1.652000,con_S6233_D11
+2023,"Retailers in household furniture,appliances and equipment",12,Full calendar year,Calendar-year average vs prior year,3696.750000,3603.000000,-0.433182,-2.273857,con_S6233_D11
+2024,"Retailers in household furniture,appliances and equipment",12,Full calendar year,Calendar-year average vs prior year,3928.750000,3922.333333,6.275783,8.862985,con_S6233_D11
+2025,"Retailers in household furniture,appliances and equipment",12,Full calendar year,Calendar-year average vs prior year,4213.416667,4377.666667,7.245731,11.608736,con_S6233_D11
+2026,"Retailers in household furniture,appliances and equipment",9,Partial year,January-September YTD vs prior year,4362.222222,4653.333333,4.204268,7.707739,con_S6233_D11
+2008,"Retailers in hardware,paint and glass",12,Full calendar year,Baseline - no prior-year coverage,4901.916667,7639.500000,,,con_S6234_D11
+2009,"Retailers in hardware,paint and glass",12,Full calendar year,Calendar-year average vs prior year,4491.500000,6308.583333,-8.372575,-17.421515,con_S6234_D11
+2010,"Retailers in hardware,paint and glass",12,Full calendar year,Calendar-year average vs prior year,4586.666667,6200.666667,2.118817,-1.710632,con_S6234_D11
+2011,"Retailers in hardware,paint and glass",12,Full calendar year,Calendar-year average vs prior year,5157.833333,6751.333333,12.452762,8.880766,con_S6234_D11
+2012,"Retailers in hardware,paint and glass",12,Full calendar year,Calendar-year average vs prior year,5700.500000,7026.500000,10.521214,4.075738,con_S6234_D11
+2013,"Retailers in hardware,paint and glass",12,Full calendar year,Calendar-year average vs prior year,6287.833333,7410.083333,10.303190,5.459095,con_S6234_D11
+2014,"Retailers in hardware,paint and glass",12,Full calendar year,Calendar-year average vs prior year,6794.166667,7619.500000,8.052588,2.826104,con_S6234_D11
+2015,"Retailers in hardware,paint and glass",12,Full calendar year,Calendar-year average vs prior year,7370.000000,8036.166667,8.475408,5.468425,con_S6234_D11
+2016,"Retailers in hardware,paint and glass",12,Full calendar year,Calendar-year average vs prior year,7644.000000,8270.166667,3.717775,2.911836,con_S6234_D11
+2017,"Retailers in hardware,paint and glass",12,Full calendar year,Calendar-year average vs prior year,7741.416667,8188.416667,1.274420,-0.988493,con_S6234_D11
+2018,"Retailers in hardware,paint and glass",12,Full calendar year,Calendar-year average vs prior year,7823.416667,8048.000000,1.059238,-1.714821,con_S6234_D11
+2019,"Retailers in hardware,paint and glass",12,Full calendar year,Calendar-year average vs prior year,7943.333333,7949.750000,1.532792,-1.220800,con_S6234_D11
+2020,"Retailers in hardware,paint and glass",12,Full calendar year,Calendar-year average vs prior year,8022.166667,7794.666667,0.992446,-1.950795,con_S6234_D11
+2021,"Retailers in hardware,paint and glass",12,Full calendar year,Calendar-year average vs prior year,9195.666667,8589.583333,14.628218,10.198212,con_S6234_D11
+2022,"Retailers in hardware,paint and glass",12,Full calendar year,Calendar-year average vs prior year,9023.583333,7983.333333,-1.871352,-7.057967,con_S6234_D11
+2023,"Retailers in hardware,paint and glass",12,Full calendar year,Calendar-year average vs prior year,9086.416667,7571.000000,0.696324,-5.164927,con_S6234_D11
+2024,"Retailers in hardware,paint and glass",12,Full calendar year,Calendar-year average vs prior year,8959.333333,7312.583333,-1.398608,-3.413244,con_S6234_D11
+2025,"Retailers in hardware,paint and glass",12,Full calendar year,Calendar-year average vs prior year,9344.916667,7597.666667,4.303706,3.898531,con_S6234_D11
+2026,"Retailers in hardware,paint and glass",9,Partial year,January-September YTD vs prior year,9487.333333,7529.888889,1.555698,-0.984761,con_S6234_D11
+2008,All other retailers,12,Full calendar year,Baseline - no prior-year coverage,7439.500000,8687.000000,,,con_S6239_D11
+2009,All other retailers,12,Full calendar year,Calendar-year average vs prior year,7588.666667,8237.583333,2.005063,-5.173439,con_S6239_D11
+2010,All other retailers,12,Full calendar year,Calendar-year average vs prior year,7816.083333,8630.416667,2.996793,4.768793,con_S6239_D11
+2011,All other retailers,12,Full calendar year,Calendar-year average vs prior year,8386.583333,9359.333333,7.299052,8.445904,con_S6239_D11
+2012,All other retailers,12,Full calendar year,Calendar-year average vs prior year,8938.000000,9863.166667,6.574986,5.383218,con_S6239_D11
+2013,All other retailers,12,Full calendar year,Calendar-year average vs prior year,9536.750000,10195.416667,6.698926,3.368594,con_S6239_D11
+2014,All other retailers,12,Full calendar year,Calendar-year average vs prior year,10021.583333,10378.166667,5.083842,1.792472,con_S6239_D11
+2015,All other retailers,12,Full calendar year,Calendar-year average vs prior year,10625.916667,10896.000000,6.030318,4.989642,con_S6239_D11
+2016,All other retailers,12,Full calendar year,Calendar-year average vs prior year,11218.166667,11057.750000,5.573637,1.484490,con_S6239_D11
+2017,All other retailers,12,Full calendar year,Calendar-year average vs prior year,12796.333333,12455.000000,14.067955,12.635934,con_S6239_D11
+2018,All other retailers,12,Full calendar year,Calendar-year average vs prior year,13669.750000,13580.833333,6.825523,9.039208,con_S6239_D11
+2019,All other retailers,12,Full calendar year,Calendar-year average vs prior year,13914.250000,13921.916667,1.788621,2.511505,con_S6239_D11
+2020,All other retailers,12,Full calendar year,Calendar-year average vs prior year,9829.500000,9829.750000,-29.356595,-29.393702,con_S6239_D11
+2021,All other retailers,12,Full calendar year,Calendar-year average vs prior year,10567.333333,10550.083333,7.506316,7.328094,con_S6239_D11
+2022,All other retailers,12,Full calendar year,Calendar-year average vs prior year,10755.333333,10554.250000,1.779068,0.039494,con_S6239_D11
+2023,All other retailers,12,Full calendar year,Calendar-year average vs prior year,10928.750000,10329.750000,1.612378,-2.127105,con_S6239_D11
+2024,All other retailers,12,Full calendar year,Calendar-year average vs prior year,10979.916667,10277.250000,0.468184,-0.508241,con_S6239_D11
+2025,All other retailers,12,Full calendar year,Calendar-year average vs prior year,11359.166667,10806.666667,3.454034,5.151346,con_S6239_D11
+2026,All other retailers,9,Partial year,January-September YTD vs prior year,12022.000000,11516.444444,6.486758,7.573352,con_S6239_D11

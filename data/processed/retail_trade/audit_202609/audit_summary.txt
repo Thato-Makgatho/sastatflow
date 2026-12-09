@@ -1,0 +1,19 @@
+SASTATFLOW RETAIL TRADE AUDIT SUMMARY
+=======================================================
+source_workbook: Retail trade sales from 2002.xlsx
+source_workbook_sha256: 8005f2e54e8de0612675a8da2c02fc9d57608d6f14bf3e4519dc3a4924f39e3c
+worksheet: Retail trade sales from 2002
+worksheet_rows: 1048576
+worksheet_columns: 306
+monthly_columns: 297
+first_reference_period: 2002-01-01
+last_reference_period: 2026-09-01
+expected_months: 297
+missing_period_headers: 0
+duplicate_period_headers: 0
+invalid_period_headers: 0
+series_rows_audited: 25
+series_with_numeric_data: 25
+total_numeric_observations: 6417
+series_with_internal_gaps: 0
+series_with_nonnumeric_values: 0

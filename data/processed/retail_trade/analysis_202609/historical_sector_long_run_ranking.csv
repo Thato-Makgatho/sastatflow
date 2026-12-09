@@ -1,0 +1,8 @@
+industry_category,series_code,coverage_start,coverage_end,yoy_growth_observations,mean_monthly_yoy_growth_pct,median_monthly_yoy_growth_pct,sample_std_dev_pp,minimum_monthly_yoy_growth_pct,maximum_monthly_yoy_growth_pct,negative_growth_months,positive_growth_months,long_run_growth_rank
+"Retailers in textiles,clothing,footwear and leather goods",con_S6232_D11,2008-01,2026-09,213,12.013515,4.412149,119.882347,-94.439698,1749.039693,44,168,1
+"Retailers in household furniture,appliances and equipment",con_S6233_D11,2008-01,2026-09,213,7.314546,3.789474,51.360371,-86.765615,738.084112,62,151,2
+All other retailers,con_S6239_D11,2008-01,2026-09,213,4.726502,2.400794,42.987958,-88.502889,601.145038,72,141,3
+"Retailers in hardware,paint and glass",con_S6234_D11,2008-01,2026-09,213,3.532650,0.000000,55.484201,-88.193669,797.160883,105,106,4
+"Retailers in pharmaceutical and medical goods,cosmetics and toiletries",con_S6231_D11,2008-01,2026-09,213,2.946761,2.756746,4.736372,-14.554058,23.172906,45,167,5
+General dealers,con_S621C_D11,2008-01,2026-09,213,2.017568,1.816892,3.597665,-13.482956,15.827097,51,162,6
+"Retailers of food, beverages and tobacco in specialised stores",con_S6220_D11,2008-01,2026-09,213,0.795835,0.123778,9.293050,-36.199310,65.866756,103,110,7

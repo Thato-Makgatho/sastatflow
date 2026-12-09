@@ -1,0 +1,6 @@
+chart_file,description
+01_long_run_constant_price_sales_index.png,Monthly constant-price sector sales indexed to the 2008 average.
+02_sector_real_sales_cagr_ranking.png,"Sector real-sales CAGR ranking, 2008-2025."
+03_latest_sector_growth_september_2026.png,September 2026 nominal and constant-price year-on-year sector growth.
+04_april_covid_shock_index.png,April 2020 and April 2021 constant-price sales indexed to April 2019.
+05_growth_volatility_sensitivity.png,Full-sample and two-month sensitivity comparison of year-on-year growth volatility.

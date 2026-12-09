@@ -1,0 +1,44 @@
+SASTATFLOW RETAIL TRADE EXTRACTION SUMMARY
+=======================================================
+source_workbook: Retail trade sales from 2002.xlsx
+source_sha256: 8005f2e54e8de0612675a8da2c02fc9d57608d6f14bf3e4519dc3a4924f39e3c
+output_file: retail_trade_sales_long.csv
+output_sha256: bd2bf2d2d3677671397932f1efa2fa5a09d74e1db50b9042e1359d7cf27f62ea
+series_extracted: 25
+periods_available: 297
+observations_extracted: 6417
+unique_observation_keys: 6417
+first_period: 2002-01
+last_period: 2026-09
+duplicate_observations: 0
+nonnumeric_observations: 0
+audit_count_reconciliation: PASSED
+source_checksum_verification: PASSED
+extraction_status: SUCCESS
+
+OBSERVATIONS BY SERIES
+con_act: 297
+con_seas: 297
+cur_act: 297
+cur_seas: 297
+sales621C: 261
+sales6220: 261
+sales6231: 261
+sales6232: 261
+sales6233: 261
+sales6234: 261
+sales6239: 261
+sales621C_D11: 261
+sales6220_D11: 261
+sales6231_D11: 261
+sales6232_D11: 261
+sales6233_D11: 261
+sales6234_D11: 261
+sales6239_D11: 261
+con_S621C_D11: 225
+con_S6220_D11: 225
+con_S6231_D11: 225
+con_S6232_D11: 225
+con_S6233_D11: 225
+con_S6234_D11: 225
+con_S6239_D11: 225

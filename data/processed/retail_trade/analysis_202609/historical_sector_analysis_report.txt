@@ -1,0 +1,32 @@
+SASTATFLOW HISTORICAL RETAIL TRADE ANALYSIS
+=================================================================
+input_file: retail_trade_sales_derived.csv
+input_sha256: c5fa8aea393f65e732560269ddeaef4fd4a6f284751c58f1cf4bd0c387324797
+industries_analysed: 7
+historical_coverage: 2008-01 to 2026-09
+months_per_industry: 225
+monthly_comparison_rows: 1575
+annual_industry_year_records: 133
+volatility_records: 28
+long_run_rankings: 7
+monthly_basis: seasonally adjusted current and constant prices
+annual_basis: average monthly sales levels
+2026_basis: January-September YTD vs January-September 2025
+volatility_basis: sample standard deviation of monthly growth
+long_run_ranking_basis: mean monthly constant-price YoY growth
+nominal_and_constant_price_growth_gap_is_not_direct_inflation: TRUE
+
+LONG-RUN REAL GROWTH RANKING
+1. Retailers in textiles,clothing,footwear and leather goods: 12.013515%
+2. Retailers in household furniture,appliances and equipment: 7.314546%
+3. All other retailers: 4.726502%
+4. Retailers in hardware,paint and glass: 3.532650%
+5. Retailers in pharmaceutical and medical goods,cosmetics and toiletries: 2.946761%
+6. General dealers: 2.017568%
+7. Retailers of food, beverages and tobacco in specialised stores: 0.795835%
+
+OUTPUT FILES
+C:\Users\27662\Documents\SASTATFLOW\data\processed\retail_trade\analysis_202609\historical_sector_monthly_comparison.csv
+C:\Users\27662\Documents\SASTATFLOW\data\processed\retail_trade\analysis_202609\historical_sector_annual_growth.csv
+C:\Users\27662\Documents\SASTATFLOW\data\processed\retail_trade\analysis_202609\historical_sector_growth_volatility.csv
+C:\Users\27662\Documents\SASTATFLOW\data\processed\retail_trade\analysis_202609\historical_sector_long_run_ranking.csv
