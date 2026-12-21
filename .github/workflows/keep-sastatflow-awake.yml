@@ -24,7 +24,7 @@ jobs:
           python -c "
           from playwright.sync_api import sync_playwright
 
-          url = 'https://streamlit.app'
+          url = 'https://thatomakgatho-sastatflow.streamlit.app'
           with sync_playwright() as p:
               browser = p.chromium.launch()
               page = browser.new_page()
