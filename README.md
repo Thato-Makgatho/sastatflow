@@ -1,90 +1,98 @@
 # SAStatFlow
 
-## Live Application
+**An independent Python and Streamlit application for statistical data ingestion, validation, cataloguing, processing and South African retail-trade analysis.**
 
-Try SAStatFlow: [Open the live application](https://thatomakgatho-sastatflow.streamlit.app/)
+[Open the live application](https://thatomakgatho-sastatflow.streamlit.app/) · [View the source code](https://github.com/Thato-Makgatho/sastatflow)
 
+## Overview
 
-**An independent statistical data processing and analysis platform prototype.**
+SAStatFlow is a developing statistical-data workflow that brings data import, quality checks, dataset organisation and applied analysis into one application. It is intended as a practical portfolio project at the intersection of economic statistics, data engineering and applied economic research.
 
-SAStatFlow is an actively developed Python and Streamlit application for importing, validating, processing, organising and analysing statistical datasets.
-
-## Current case study
-
-Statistics South Africa: P6242.1 – Retail Trade Sales (New time series), from January 2002.
-
-The project explores historical retail-trade trends, sector performance, data quality, growth rates, robustness analysis and statistical visualisation.
+The current public case study uses Statistics South Africa's **P6242.1 - Retail Trade Sales** time series, which begins in January 2002. The project explores historical retail-trade trends, sector performance, growth rates, data quality and statistical visualisation.
 
 ## Main capabilities
 
 - Import CSV and Excel statistical datasets.
-- Validate metadata and inspect data quality.
-- Identify missing values, duplicates and potential data issues.
+- Inspect metadata, missing values, duplicates and potential data-quality issues.
 - Standardise and process statistical datasets.
 - Maintain a SQLite-based dataset catalogue.
-- Manage versioned dataset bundles and verify file integrity.
+- Manage dataset bundles and verify file integrity.
 - Explore retail-trade time series and sector performance.
-- Generate analytical reports and visualisations.
+- Produce analytical reports, robustness outputs and visualisations.
 
 ## Technology
 
-- Python, Pandas and NumPy
-- Streamlit
-- Plotly and Matplotlib
-- SQLite
-- OpenPyXL and XlsxWriter
-- Pydantic
-- Pytest
+- **Language and data:** Python, Pandas and NumPy
+- **Application:** Streamlit
+- **Visualisation:** Plotly and Matplotlib
+- **Storage:** SQLite and filesystem-based dataset storage
+- **Excel:** OpenPyXL and XlsxWriter
+- **Validation:** Pydantic
+- **Testing:** Pytest
 
 ## Run locally
 
-Install dependencies:
+Python 3.12 is recommended for the current development environment.
 
-    python -m venv .venv
-    pip install -r requirements.txt
+Create and activate a virtual environment.
 
-On Windows, activate the environment:
+**Windows PowerShell**
 
-    .venv\Scripts\Activate.ps1
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+python -m pip install -r requirements-dev.txt
+streamlit run app.py
+```
 
-Launch the application:
+**macOS / Linux**
 
-    streamlit run app.py
+```bash
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+python -m pip install -r requirements-dev.txt
+streamlit run app.py
+```
 
-## Testing
+## Tests
 
-The local test suite recorded 173 passing tests on 9 December 2026.
+The repository includes tests covering dataset cataloguing, data import, filesystem storage, data-quality rules, retail-trade analysis and Streamlit integration.
 
-Run tests using:
+Run the test suite from the repository root:
 
-    python -m pytest -q
+```bash
+python -m pytest -q
+```
 
-## Deployment and storage
+Test counts can change as the project evolves. For that reason, this README does not advertise a historical test count as the current result.
 
-The application is designed for deployment using Streamlit Community Cloud, with app.py as its entry point.
+**GitHub Actions note:** the currently published scheduled workflow is used to check/wake the hosted Streamlit application. It is not an automated test-CI workflow. Treat local test results and hosted-app availability as separate checks.
 
-The catalogue and managed dataset bundles currently use local SQLite and filesystem storage. Hosted deployments should treat uploaded datasets and catalogue records as temporary until durable external storage is implemented.
+## Data provenance and limitations
 
-Do not upload confidential or sensitive datasets.
+The retail-trade case study uses data published by Statistics South Africa. Source files, derived datasets and analytical outputs are maintained in the repository's data and reports directories. Consult the source files and accompanying documentation for the data vintage and transformations used.
 
-## Data provenance
+SAStatFlow is an independent portfolio project and is not affiliated with or endorsed by Statistics South Africa. Stats SA retains copyright in its products; the source is acknowledged as required by its published terms.
 
-The current retail-trade case study uses data published by Statistics South Africa. Source files and derived analytical datasets are maintained in the project data directory.
+The catalogue and managed dataset bundles currently use local SQLite and filesystem storage. Hosted deployments should treat uploaded datasets and catalogue records as temporary until durable external storage is implemented. Do not upload confidential or sensitive datasets.
 
-SAStatFlow is an independent portfolio project and is not affiliated with or endorsed by Statistics South Africa.
+## Repository guide
+
+- `app.py` - Streamlit application entry point.
+- `docs/` - architecture, operations and acceptance documentation.
+- `data/` - source and processed statistical datasets.
+- `reports/` - generated retail-trade analysis outputs and visualisations.
+- `tests/` - automated test suite.
+- `.github/workflows/` - repository automation.
 
 ## Development status
 
-SAStatFlow is actively being developed. Features, analytical methods, validation rules and deployment architecture will continue to evolve.
+SAStatFlow is an actively developed portfolio prototype. Analytical methods, validation rules, application structure and deployment architecture may change. Check the repository's latest commits and documentation before relying on a particular feature.
 
-## Acknowledgement and copyright
+## Source acknowledgement
 
-The source statistical data is published by Statistics South Africa (Stats SA).
+**Statistics South Africa (Stats SA):** [P6242.1 - Retail trade sales](https://www.statssa.gov.za/?PPN=P6242.1&SCH=74366&page_id=1854).
 
-Source: [Stats SA, P6242.1 - Retail trade sales, September 2026](https://www.statssa.gov.za/?PPN=P6242.1&SCH=74366&page_id=1854).
-
-Copyright: [Stats SA copyright and disclaimer](https://www.statssa.gov.za/?page_id=425).
-
-Stats SA retains copyright in its products. Stats SA is acknowledged as the source of the basic data. The processing workflows, derived analytical outputs and interpretations in this project are the author's independent work.
-
-SAStatFlow is not affiliated with or endorsed by Statistics South Africa.
+[Stats SA copyright and disclaimer](https://www.statssa.gov.za/?page_id=425).
